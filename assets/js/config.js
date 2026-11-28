@@ -304,6 +304,20 @@ window.SITE = {
       embed: "https://www.instagram.com/p/DHvxHn8MVtR/embed/",
       url: "https://www.instagram.com/p/DHvxHn8MVtR/" },
 
+    { platform: "instagram", category: "brand", brand: "Six5SIX Sport", brandKey: "six5six",
+      title: "Six5SIX sportswear reel",
+      metric: "Featured", metricLabel: "likes",
+      thumb: "assets/img/work/six5six-reel-1.jpg",
+      embed: "https://www.instagram.com/reel/Df4G-VhykRM/embed/",
+      url: "https://www.instagram.com/reel/Df4G-VhykRM/" },
+
+    { platform: "instagram", category: "brand", brand: "Ofside", brandKey: "ofside",
+      title: "Ofside football collaboration",
+      metric: "Featured", metricLabel: "likes",
+      thumb: "assets/img/work/ofside-reel-1.jpg",
+      embed: "https://www.instagram.com/reel/DgE_td3hTWr/embed/",
+      url: "https://www.instagram.com/reel/DgE_td3hTWr/" },
+
     /* ── Full back catalogue. Not shown in the grid, but reachable from the brand tiles. ── */
     { platform: "instagram", category: "brand", brand: "Nivia Sports", brandKey: "nivia",
       title: "ASMR training session with the new Ash football",
