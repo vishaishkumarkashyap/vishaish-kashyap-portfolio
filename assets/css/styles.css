@@ -558,7 +558,7 @@ ul{ list-style:none; }
   fill:var(--volt); text-transform:uppercase;
 }
 .seal__core{
-  font-family:var(--ff-display); font-size:1.5rem; color:var(--text); letter-spacing:.02em;
+  font-family:var(--ff-display); font-size:1.5rem; color:var(--orange); letter-spacing:.02em;
 }
 
 .portrait__meta{

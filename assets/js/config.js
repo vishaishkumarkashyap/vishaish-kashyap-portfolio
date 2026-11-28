@@ -172,7 +172,8 @@ window.SITE = {
      note:  one line on what you made for them                              */
   brands: [
     { name: "Nivia Sports",     key: "nivia",       category: "Sportswear",  logo: "nivia.png",        note: "Ash turf football campaign: reels, training content and a football-first lifestyle shoot.", url: "https://www.instagram.com/niviasports/" },
-    { name: "SIX5SIX Sport",   key: "six5six",     category: "Apparel",     logo: "six5six.png",  blend: "invert", pending: true, note: "Multi-format sportswear campaign, dropping shortly.", url: "https://www.instagram.com/six5sixsport/" },
+    { name: "Ofside",          key: "ofside",      category: "Apparel",     logo: "ofside.png",       note: "Football content for a growing fanbase, reel and on-ground coverage.", url: "https://www.instagram.com/getofside/" },
+    { name: "SIX5SIX Sport",   key: "six5six",     category: "Apparel",     logo: "six5six.png",      blend: "invert", note: "Multi-format sportswear campaign, dropping shortly.", url: "https://www.instagram.com/six5sixsport/" },
     { name: "ACE Blend",        key: "aceblend",    category: "Nutrition",   logo: "aceblend.png",     note: "YouTube brand film and product-led content for a clinical nutrition brand.", url: "https://www.instagram.com/ace.blend/" },
     { name: "Frido",            key: "frido",       category: "Health tech", logo: "frido.png",        note: "Product-first reel built around the actual use case, not a spec sheet.", url: "https://www.instagram.com/myfrido/" },
     { name: "Greenex",          key: "greenex",     category: "Nutrition",   logo: "greenex.png",      note: "GXN sports performance supplements, from founder stories to giveaway campaigns.", url: "https://www.instagram.com/greenex_nutrition/" },
@@ -575,6 +576,34 @@ window.SITE = {
       name: "Ananya Iyer",
       role: "Brand Manager",
       company: "Sports Equipment Brand"
+    },
+    {
+      quote:
+        "Great Content overall, it's liked would definitely be doing more by Saksham Makani: senior brand manager at Nivia Sports",
+      name: "Saksham Makani",
+      role: "Senior Brand Manager",
+      company: "Nivia Sports"
+    },
+    {
+      quote:
+        "Just wanted to say thank you for the lovely video❤️ It was an amazing experience to work with you and yes would definitely reach out in future for more such products! by team Casence",
+      name: "",
+      role: "",
+      company: "Casence"
+    },
+    {
+      quote:
+        "We are really mesmerised by the response on the recent video on our collaboration, great style and storytelling in that one, would love to work on a few more campaigns by team Ofside",
+      name: "",
+      role: "",
+      company: "Ofside"
+    },
+    {
+      quote:
+        "The video turned out really well bro, love it! by SIx5Six sports",
+      name: "",
+      role: "",
+      company: "Six5SIX Sport"
     }
   ],
 
